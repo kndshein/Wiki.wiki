@@ -49,6 +49,10 @@
 * `git config --list --show-origin` to list the configs
 
 #### [Git SSH Keys](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
-1. `ssh-keygen -t ed25519 -C "your_email@example.com"`
-2. Enter to continue with the default directory
-3. (Optional) Passphrase - press Enter for no passphrase
+1. Open Git Bash
+2. `cd ~`
+3. `ssh-keygen -t ed25519 -C "your_email@example.com"`
+4. Enter to continue with the default directory
+5. (Optional) Passphrase - press Enter for no passphrase
+6. `cd .ssh` or wherever the SSH Key is stored
+7. `ls` > `cat <ssh filename>.pub`
