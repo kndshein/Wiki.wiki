@@ -41,4 +41,4 @@
       - Save the file and run `source ~/.bash_profile` in the terminal
       - Run `yarn`
       - Run `yarn --version` to check
-      - If there is still errors, godspeed
+      - If there are still errors, godspeed
