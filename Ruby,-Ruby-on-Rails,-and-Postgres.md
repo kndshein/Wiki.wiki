@@ -43,6 +43,7 @@
       - Save the file and run `source ~/.bash_profile` in the terminal
       - Run `yarn`
       - Run `yarn --version` to check
+      - Alternatively, try `sudo npm uninstall yarn` and reinstall it by running `sudo npm install --global yarn`
       - If there are still errors, [godspeed](https://stackoverflow.com/questions/40317578/yarn-global-command-not-working)
 
 ## Postgres
@@ -53,3 +54,12 @@
 1. `sudo apt install postgresql postgresql-contrib`
 
 #### [Configure Postgres](https://tuts.alexmercedcoder.com/2021/2/linuxpostgres/)
+
+1. `sudo su postgres`
+1. `psql`
+1. `CREATE USER <YourLinuxUsername> WITH SUPERUSER PASSWORD '<YourPassword>'; (!important: make sure it's single quotes, and end the command with `;`)
+1. `CREATE DATABASE <YourLinuxUsername>;` (!important: again, make sure the command line ends with `;`)
+1. `\q`
+1. `exit`
+1. `psql` to check if you can access with your username
+1. `\conninfo` to validate if installation worked
