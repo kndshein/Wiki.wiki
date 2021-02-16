@@ -74,6 +74,10 @@
 
 #### VSCode Settings & Extensions
 
-* In VSCode > Manage > Settings > Search "wrap" > Editor:Word Wrap to "on"
+* In VSCode > Manage > Settings > Search "wrap" > Editor: Word Wrap to "on"
 * Auto Close Tag
 * Auto Rename Tag
+* Bracket Pair Colorizer 2
+* Live Server
+* Markdown Preview Github Styling
+* Prettier (Manage > Settings > Search "Formatter" > Editor: Default Formatter to "esbenp.prettier-vscode"
