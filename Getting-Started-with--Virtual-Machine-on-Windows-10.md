@@ -99,3 +99,8 @@
 2. Enable the theme
 3. Run VSCode as superuser
 4. Ctrl + Shift + P > "Enable Neon Colors"
+
+#### Google Chrome Theme
+1. Settings > More Tools > Extensions
+2. Hamburger Menu > "Open Chrome Web Store"
+3. Search for "Cyberpunk by Angus"
