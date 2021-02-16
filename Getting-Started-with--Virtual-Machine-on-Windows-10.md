@@ -11,3 +11,10 @@
 4. VDI (VirtualBox Disk Image)
 5. Fixed Size
 6. 256 GB
+7. Select created virtual machine > Settings > Storage
+8. Under Storage Devices > Controller:IDE > Optical Drive: "IDE Secondary Master" > Click on the CD Icon
+9. Browse for the downloaded ISO > OK
+10. Turn on Virtual Machine
+
+#### Set Up Xubuntu
+1. 
