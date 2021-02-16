@@ -1,1 +1,3 @@
-# A Repo Just to Store Things
+#### React
+#### Ruby, Ruby on Rails
+#### Postgres
