@@ -47,3 +47,5 @@
 * `git config --global user.email "<email@email.com>"
 * (optional) `git config --global init.defaultBranch main`
 * `git config --list --show-origin` to list the configs
+
+#### [Git SSH Keys](https://www.youtube.com/watch?v=6u84sACs0v0)
