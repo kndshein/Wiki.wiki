@@ -84,6 +84,18 @@
 
 ## (Optional) Theme for a Cyberpunk look
 
+#### GNOME Themes
 * ["Candy" Icon Pack](https://www.xfce-look.org/p/1305251/)
 * ["Sweet" Folder Icon Pack](https://www.opendesktop.org/p/1284047/) (to be used in conjunction to "Candy" Icon Pack)
 * ["Sweet" Theme](https://www.gnome-look.org/p/1253385/)
+
+1. Extract the folders and put the icons and theme folders in `.icons` and `.themes` folders in ~ directory respectively
+2. Xubuntu Menu > Settings > Appearance > Style > "Sweet-Dark"
+3. Xubuntu Menu > Settings > Appearance > Icons > "Sweet-Rainbow"
+4. Xubuntu Menu > Settings > Windows Manager > Style > "Sweet-Dark"
+
+#### VSCode Theme
+1. Search "Synthwave 84" in Extensions
+2. Enable the theme
+3. Run VSCode as superuser
+4. Ctrl + Shift + P > "Enable Neon Colors"
