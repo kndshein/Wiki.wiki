@@ -17,4 +17,7 @@
 10. Turn on Virtual Machine
 
 #### Set Up Xubuntu
-1. 
+1. "Install Xubuntu"
+2. "Download updates while installing Xubuntu", leave "Install third-party software for..." unchecked
+3. "Erase disk and install Xubuntu"
+4. Enter credentials
