@@ -1,3 +1,5 @@
+## Ruby
+
 #### rbenv
 1. Check if rbenv is installed using `rbenv`. If installed upgrade using `git -C "$(rbenv root)"/plugins/ruby-build pull`
 1. `sudo apt install rbenv`
@@ -42,3 +44,12 @@
       - Run `yarn`
       - Run `yarn --version` to check
       - If there are still errors, [godspeed](https://stackoverflow.com/questions/40317578/yarn-global-command-not-working)
+
+## Postgres
+
+#### [Install Postgres](https://www.digitalocean.com/community/tutorials/how-to-install-postgresql-on-ubuntu-20-04-quickstart)
+
+1. `sudo apt update`
+1. `sudo apt install postgresql postgresql-contrib`
+
+#### [Configure Postgres](https://tuts.alexmercedcoder.com/2021/2/linuxpostgres/)
