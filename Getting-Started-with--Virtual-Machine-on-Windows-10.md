@@ -16,8 +16,18 @@
 9. Browse for the downloaded ISO > OK
 10. Turn on Virtual Machine
 
-#### Set Up Xubuntu
+#### [Install Xubuntu](http://www.fixedbyvonnie.com/2015/07/how-to-setup-virtualbox-in-windows/)
 1. "Install Xubuntu"
 2. "Download updates while installing Xubuntu", leave "Install third-party software for..." unchecked
 3. "Erase disk and install Xubuntu"
 4. Enter credentials
+5. Prompt to restart the "computer"
+6. Prompt to press enter after removing medium - just press enter
+
+#### [Set Up Xubuntu](http://www.fixedbyvonnie.com/2015/07/how-to-setup-xubuntu-linux-in-virtualbox-step-by-step/)
+1. Login
+2. VirtualBox Menu > Devices > "Insert Guest Additions CD Image"
+3. Open Terminal Emulator
+4. Type in `sudo apt-get install build-essential module-assistant`
+5. `sudo m-a prepare`
+6. `sudo /media/kndshein/VBox_GAs_6.1.16/VBoxLinuxAdditions.run` using appropriate username and file directory
