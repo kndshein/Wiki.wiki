@@ -36,3 +36,14 @@
 9. Toggle Right Ctrl + F to Fullscreen to readjust screen
 10. In VirtualBox Menu > Devices > Shared Clipboard > Bidirectional
 11. Shut down Xubuntu and adjust Processor and Video Memory in VirtualBox > Settings > System
+
+## Git Shit
+
+#### Install git
+* `sudo apt install git`
+
+#### Git Configs
+* `git config --global user.name "<Name Here>"
+* `git config --global user.email "<email@email.com>"
+* (optional) `git config --global init.defaultBranch main`
+* `git config --list --show-origin` to list the configs
