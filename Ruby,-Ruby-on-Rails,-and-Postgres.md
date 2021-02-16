@@ -1,4 +1,4 @@
-## Ruby
+## Ruby on Rails
 
 #### rbenv
 1. Check if rbenv is installed using `rbenv`. If installed upgrade using `git -C "$(rbenv root)"/plugins/ruby-build pull`
