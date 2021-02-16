@@ -81,3 +81,9 @@
 * Live Server
 * Markdown Preview Github Styling
 * Prettier (Manage > Settings > Search "Formatter" > Editor: Default Formatter to "esbenp.prettier-vscode"
+
+## (Optional) Theme for a Cyberpunk look
+
+* ["Candy" Icon Pack](https://www.xfce-look.org/p/1305251/)
+* ["Sweet" Folder Icon Pack](https://www.opendesktop.org/p/1284047/) (to be used in conjunction to "Candy" Icon Pack)
+* ["Sweet" Theme](https://www.gnome-look.org/p/1253385/)
