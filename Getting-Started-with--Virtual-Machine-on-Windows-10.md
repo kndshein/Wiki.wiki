@@ -28,6 +28,10 @@
 1. Login
 2. VirtualBox Menu > Devices > "Insert Guest Additions CD Image"
 3. Open Terminal Emulator
-4. Type in `sudo apt-get install build-essential module-assistant`
+4. `sudo apt-get install build-essential module-assistant`
 5. `sudo m-a prepare`
 6. `sudo /media/kndshein/VBox_GAs_6.1.16/VBoxLinuxAdditions.run` using appropriate username and file directory
+7. Restart Xubuntu (Top left menu > Power button > Restart)
+8. In VirtualBox Menu > File > Preferences > Display > Maximum Guest Screen Size "Hint" > Change width and height > OK
+9. Toggle Right Ctrl + F to Fullscreen to readjust screen
+10. In VirtualBox Menu > Devices > Shared Clipboard > Bidirectional
