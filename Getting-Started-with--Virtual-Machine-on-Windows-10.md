@@ -48,4 +48,7 @@
 * (optional) `git config --global init.defaultBranch main`
 * `git config --list --show-origin` to list the configs
 
-#### [Git SSH Keys](https://www.youtube.com/watch?v=6u84sACs0v0)
+#### [Git SSH Keys](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+1. `ssh-keygen -t ed25519 -C "your_email@example.com"`
+2. Enter to continue with the default directory
+3. (Optional) Passphrase - press Enter for no passphrase
