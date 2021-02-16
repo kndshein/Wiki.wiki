@@ -41,4 +41,4 @@
       - Save the file and run `source ~/.bash_profile` in the terminal
       - Run `yarn`
       - Run `yarn --version` to check
-      - If there are still errors, godspeed
+      - If there are still errors, [godspeed](https://stackoverflow.com/questions/40317578/yarn-global-command-not-working)
