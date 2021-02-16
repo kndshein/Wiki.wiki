@@ -33,4 +33,12 @@
 1. `cd blog`
 1. Run `rails s` to start the server
    - If `rails s` throws errors, you need to run `rails webpacker:install`, and then, run `rails s` again.
-   - If `rails webpacker:install` throws errors, you may need to [download yarn](https://classic.yarnpkg.com/en/docs/install/#linux-stable) using `npm install --global yarn`, and then, run `rails webpacker:install` again.
+   - If `rails webpacker:install` throws errors, you may need to [download yarn](https://classic.yarnpkg.com/en/docs/install/#linux-stable) using `sudo npm install --global yarn`, and then, run `rails webpacker:install` again.
+      - Check if yarn is correctly installed by running `yarn --version`
+      - If yarn is not installed despite `sudo npm install --global yarn`, read the output on the terminal
+      - In `~` directory, create a file called `.bash_profile` using `touch .bash_profile`
+      - Open the new file and insert `export PATH="$PATH:/usr/local/lib/node_modules/yarn/bin"` by varying the directory path from the terminal output
+      - Save the file and run `source ~/.bash_profile` in the terminal
+      - Run `yarn`
+      - Run `yarn --version` to check
+      - If there is still errors, godspeed
