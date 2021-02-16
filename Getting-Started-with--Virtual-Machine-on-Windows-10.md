@@ -60,9 +60,20 @@
 9. Go to [Github](https://www.github.com) > Settings > SSH and GPG keys > New SSH Key
 9. Paste the code > Add SSH Key
 
-#### Node.js and npm
+## Node.js and npm
+
 1. `sudo apt update`
 2. `sudo apt install nodejs`
 3. `sudo apt install npm`
 4. `nodejs -v` to check if node.js was installed and to see its version
 5. `npm -v` to check if npm was installed and to see its version
+
+## VSCode
+
+#### [Install VSCode](https://code.visualstudio.com/)
+
+#### VSCode Settings & Extensions
+
+* In VSCode > Manage > Settings > Search "wrap" > Editor:Word Wrap to "on"
+* Auto Close Tag
+* Auto Rename Tag
