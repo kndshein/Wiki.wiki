@@ -35,3 +35,4 @@
 8. In VirtualBox Menu > File > Preferences > Display > Maximum Guest Screen Size "Hint" > Change width and height > OK
 9. Toggle Right Ctrl + F to Fullscreen to readjust screen
 10. In VirtualBox Menu > Devices > Shared Clipboard > Bidirectional
+11. Shut down Xubuntu and adjust Processor and Video Memory in VirtualBox > Settings > System
