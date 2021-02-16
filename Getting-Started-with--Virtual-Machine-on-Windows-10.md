@@ -56,3 +56,6 @@
 5. (Optional) Passphrase - press Enter for no passphrase
 6. `cd .ssh` or wherever the SSH Key is stored
 7. `ls` > `cat <ssh filename>.pub`
+8. Copy the generated code in its entirety
+9. Go to [Github](https://www.github.com) > Settings > SSH and GPG keys > New SSH Key
+9. Paste the code > Add SSH Key
